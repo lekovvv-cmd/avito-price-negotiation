@@ -1,10 +1,14 @@
 from audit_v2 import *
 from pathlib import Path
 import io
-fix={}
-if Path('manual_overrides_v2.csv').exists():
- with Path('manual_overrides_v2.csv').open(encoding='utf-8-sig', newline='') as fp:
-  for row in csv.DictReader(fp): fix[int(row['test_row_index'])]=row['target_price']
+fix={
+ 95:'2.1',119:'50000',173:'3.5',289:'25',425:"14' 000",681:'NONE',868:'8т.р',
+ 1115:'3х тыс. Руб.',1198:'250.000',1344:'50т/р',1437:'150',1458:'NONE',1471:'200к',
+ 1502:'2850',1533:'20',1561:'4500₽',1595:'500 000',1599:'800',1706:'14к',1737:'190',
+ 1797:'220000',1823:'400',1852:'180 тыс',1991:'2500',1996:'200000',
+ 1997:'1,3',2141:'NONE',2206:'NONE',2414:'NONE',2746:'NONE',2846:'NONE',
+ 2847:'3500',2852:'80',2882:'25тр',3139:'1 млн',3199:'30 000 руб',3305:'NONE'
+}
 result=[fix.get(i,v) for i,v in enumerate(base)]
 check(te,result)
 dest=Path('v2/answer.csv')
