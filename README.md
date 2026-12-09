@@ -16,7 +16,7 @@
 
 ## Установка зависимостей
 
-Требуется Python 3.10 или новее. Используются NumPy, SciPy, scikit-learn и threadpoolctl; версии закреплены в `requirements.txt`.
+Для воспроизведения используйте Python 3.14.5: на нём проверен полный запуск. Закреплённые в `requirements.txt` зависимости требуют Python 3.11 или новее.
 
 ```bash
 python -m venv .venv
