@@ -1,0 +1,9 @@
+upload/
+*.csv
+*.pkl
+__pycache__/
+.venv/
+v2/
+v3/
+res.pkl
+manual_overrides_v*.csv
